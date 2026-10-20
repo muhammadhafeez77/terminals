@@ -1,5 +1,5 @@
 # Terminals
 
-## Alacritty
+- Alacritty
 
-## Wezterm
+-  Wezterm
