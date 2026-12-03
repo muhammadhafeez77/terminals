@@ -3,3 +3,5 @@
 - Alacritty
 
 -  Wezterm
+
+- Kitty
